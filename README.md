@@ -2,7 +2,7 @@
 
 Business analysis of an internal system that manages workflows between customer support and development teams.
 
-📄 **[Full document (PDF)](Task_Tracking_System_BA.pdf)**
+📄 **[Full document (PDF)](BA-test-task-PoltoratskaIryna.pdf)**
 
 ## Product roadmap
 - Proposal to the client written as an email
